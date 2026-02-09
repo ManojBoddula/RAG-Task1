@@ -1,0 +1,14 @@
+# Secrets
+.env
+
+# Local Database
+faiss_db/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.venv/
+env/
